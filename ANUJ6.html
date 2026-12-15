@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ShopEasy</title>
+
+    <style>
+        body {
+            margin: 10px;
+            padding: 8px;
+            border: 1px solid #333;
+            background-color: #f5f6fa;
+            font-family: Arial, sans-serif;
+        }
+
+        .header {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 6px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .product-card {
+            width: 180px;
+            margin: 8px auto;
+            padding: 5px;
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+
+        .product-image {
+            width: 100%;
+            height: 95px;
+            background-color: #f0f0f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .product-image svg {
+            height: 100%;
+            width: 100%;
+        }
+
+        .product-name {
+            font-size: 11px;
+            margin: 5px 0 3px;
+        }
+
+        .description {
+            font-size: 8px;
+            color: gray;
+            margin: 3px 0;
+        }
+
+        .price {
+            color: green;
+            font-size: 10px;
+            font-weight: bold;
+        }
+
+        .old-price {
+            color: gray;
+            font-size: 8px;
+            text-decoration: line-through;
+        }
+
+        .cart-btn {
+            width: 100%;
+            background-color: #0066cc;
+            color: white;
+            border: none;
+            padding: 6px;
+            margin-top: 5px;
+            font-size: 9px;
+            cursor: pointer;
+        }
+
+        .cart-btn:hover {
+            background-color: #004c99;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        ShopEasy
+    </div>
+
+    <div class="product-card">
+
+        <div class="product-image">
+            <svg viewBox="0 0 180 100"
+                 xmlns="http://www.w3.org/2000/svg">
+                <path d="M48 0 L18 8 L0 30
+                L20 42 L28 29 L28 100
+                L152 100 L152 29 L160 42
+                L180 30 L162 8 L132 0
+                L115 0 Q90 15 65 0 Z"
+                fill="#087e50"/>
+            </svg>
+        </div>
+
+        <h3 class="product-name">
+            Classic Cotton T-Shirt
+        </h3>
+
+        <p class="description">
+            Soft, breathable cotton. Regular fit.
+            Available in multiple colors.
+        </p>
+
+        <span class="price">₹799</span>
+        <span class="old-price">₹1,499</span>
+
+        <button class="cart-btn"
+        onclick="alert('Added to Cart!')">
+            Add to Cart
+        </button>
+
+    </div>
+
+</body>
+</html>
