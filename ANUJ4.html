@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hotel Room Booking Form</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: white;
+        }
+
+        .container {
+            width: 700px;
+            margin: 30px auto;
+            padding: 30px;
+            border: 3px solid black;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 32px;
+        }
+
+        label {
+            display: inline-block;
+            width: 160px;
+            text-align: right;
+            margin: 10px;
+            font-weight: bold;
+        }
+
+        input, select {
+            padding: 6px;
+            width: 250px;
+        }
+
+        textarea {
+            width: 500px;
+            height: 90px;
+            margin-top: 5px;
+        }
+
+        button {
+            padding: 5px 15px;
+            margin: 10px 2px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Hotel Room Booking Form</h1>
+
+    <form>
+
+        <label>Full Name:</label>
+        <input type="text" placeholder="Enter your name" required>
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" placeholder="Enter your email" required>
+        <br><br>
+
+        <label>Phone:</label>
+        <input type="tel" placeholder="Enter phone number" required>
+        <br><br>
+
+        <label>Check-in Date:</label>
+        <input type="date" required>
+        <br><br>
+
+        <label>Check-out Date:</label>
+        <input type="date" required>
+        <br><br>
+
+        <label>Room Type:</label>
+        <select>
+            <option>Single Room</option>
+            <option>Double Room</option>
+            <option>Deluxe Room</option>
+            <option>Suite Room</option>
+        </select>
+        <br><br>
+
+        <label>Number of Guests:</label>
+        <input type="number" min="1" style="width: 90px;" required>
+        <br><br>
+
+        <b>Special Requests:</b>
+        <br>
+
+        <textarea placeholder="Enter your special requests"></textarea>
+
+        <br><br>
+
+        <button type="submit">Book Now</button>
+        <button type="reset">Reset Form</button>
+
+    </form>
+
+</div>
+ <br><br>
+<div class="student-info">
+    NAME = ANUJ RAJPOOT<br>
+    ADMISSION NO = 2026B01010271<br>
+    CLASS = CSE 3
+</div>
+
+</body>
+</html>
